@@ -1,4 +1,4 @@
-# 👋 Welcome to 2025 Spring SWPP Team 06 Wiki
+# 🏠 Welcome to 2025 Spring SWPP Team 06 Wiki
 
 This is the official documentation hub for the **2025 Spring Software Project (SWPP)** developed by Team 06.
 
